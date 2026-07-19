@@ -1,0 +1,3 @@
+output/*
+!output/transcripts/.gitkeep
+!output/knowledge/.gitkeep
