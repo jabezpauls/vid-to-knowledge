@@ -1,0 +1,19 @@
+services:
+  transcriber:
+    build:
+      context: ./docker/transcriber
+      dockerfile: Dockerfile
+    image: vid-to-knowledge-transcriber
+    volumes:
+      - ./output:/output
+      - hf-cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  hf-cache:
