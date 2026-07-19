@@ -1,3 +1,5 @@
 output/*
 !output/transcripts/.gitkeep
 !output/knowledge/.gitkeep
+__pycache__/
+*.pyc
